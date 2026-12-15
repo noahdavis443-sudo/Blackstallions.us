@@ -3,7 +3,8 @@ document.addEventListener('DOMContentLoaded', function () {
   var links = document.querySelector('.nav-links');
   if (toggle && links) {
     toggle.addEventListener('click', function () {
-      links.classList.toggle('open');
+      var isExpanded = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(isExpanded));
     });
   }
 });
