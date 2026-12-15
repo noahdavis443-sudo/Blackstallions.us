@@ -62,11 +62,24 @@ header {
 }
 .nav-toggle {
   display: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0;
   background: none;
   border: none;
   color: var(--white);
-  font-size: 1.6rem;
   cursor: pointer;
+}
+.nav-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  border-radius: 1px;
+  background: currentColor;
 }
 
 @media (max-width: 720px) {
@@ -85,7 +98,7 @@ header {
     padding: 16px 24px;
     border-bottom: 1px solid #222;
   }
-  .nav-toggle { display: block; }
+  .nav-toggle { display: flex; }
 }
 
 /* Hero */
