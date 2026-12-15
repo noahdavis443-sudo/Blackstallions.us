@@ -1,84 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact | Black Stallions LP</title>
-<meta name="description" content="Get a freight quote from Black Stallions LP or get in touch with our team.">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Black Stallions LP</title>
+  <meta name="description" content="Get a freight quote from Black Stallions LP or get in touch with our team.">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
+  <header>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="index.html">BLACK <span>STALLIONS</span> LP</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-controls="site-nav" aria-expanded="false"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+      <div class="nav-links" id="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="active" aria-current="page">Contact</a>
+      </div>
+    </nav>
+  </header>
 
-<header>
-  <nav class="nav">
-    <a class="logo" href="index.html">BLACK <span>STALLIONS</span> LP</a>
-    <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="services.html">Services</a>
-      <a href="contact.html" class="active">Contact</a>
-    </div>
-  </nav>
-</header>
+  <main>
+    <section class="hero small">
+      <div class="tag">Contact</div>
+      <h1>Let&apos;s Get Connected</h1>
+      <p class="lead">Reach out about freight availability, dispatch, or backhaul options.</p>
+    </section>
 
-<section class="hero small">
-  <div class="tag">Contact</div>
-  <h1>Let's Get Connected — we'll respond with availability.
-
-</h1>
-  <p class="lead">Reach us at Business@blackstallions.us</p>
-</section>
-
-<section>
-  <div class="contact-grid">
-    <div>
-      <div class="info-item">
-        <div class="label">Phone</div>
-        <div class="value">[315-953-6939]</div>
-      </div>
-      <div class="info-item">
-        <div class="label">Email</div>
-        <div class="value">[Business@blackstallions.us]</div>
-      </div>
-      <div class="info-item">
-        <div class="label">Office</div>
-        <div class="value">Based out of, Memphis, TN </div>
-      </div>
-      <div class="info-item">
-        <div class="label">Operating Authority</div>
-      </div>
-      <div class="info-item">
-        <div class="label">Hours</div>
-        <div class="value"> Mon&ndash;Fri [8am&ndash;6pm]</div>
-      </div>
-    </div>
-    <div>
-      <!--
-      Carrier Registratioin Form:
-        https://docs.google.com/forms/d/1UyHK94miRTGozLYyNYrCQ8KdJ0zpio3dlXR4cn2Nuec/edit
-      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <section>
+      <div class="contact-grid">
         <div>
-          
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Contact</h4>
-      <ul>
-        </li>
-      </ul>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span>&copy; <span id="year"></span> Black Stallions LP. All rights reserved.</span>
-    <span>Site built for Black Stallions LP</span>
-  </div>
-</footer>
+          <h2>Talk with our team</h2>
+          <p>Contact us directly and we&apos;ll respond with availability.</p>
+        </div>
+        <div>
+          <div class="info-item">
+            <div class="label">Phone</div>
+            <div class="value"><a href="tel:+13159536939">315-953-6939</a></div>
+          </div>
+          <div class="info-item">
+            <div class="label">Email</div>
+            <div class="value"><a href="mailto:Business@blackstallions.us">Business@blackstallions.us</a></div>
+          </div>
+          <div class="info-item">
+            <div class="label">Office</div>
+            <div class="value">Memphis, TN</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<script src="nav.js"></script>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>BLACK STALLIONS LP</h4>
+        <p style="font-size:0.9rem; max-width:320px;">A trucking and logistics partner connecting owner-operators and moving companies with freight opportunities.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+13159536939">Phone: 315-953-6939</a></li>
+          <li><a href="mailto:Business@blackstallions.us">Email: Business@blackstallions.us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Black Stallions LP. All rights reserved.</span>
+      <span>Site built for Black Stallions LP</span>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

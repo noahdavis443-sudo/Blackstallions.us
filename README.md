@@ -1,30 +1,15 @@
 # Black Stallions LP — Website
 
-A simple 4-page static site: Home, About, Services, Contact.
+A static website with Home, About, Services, Contact, and Privacy Policy pages. `blackstallions-onefile.html` is an alternate single-page version.
 
-## Before you deploy — fill in your real details
+## Contact
 
-Search each HTML file for anything in `[brackets]` and replace it with your real information:
+The Contact page provides clickable phone and email links; it does not currently submit a web form. The alternate single-page version uses an email link as well. To add a working form, connect a form service and verify its destination before publishing.
 
-- `315-953-6939`
-- `[Your Email]` / `Business@blackstallions.us`
-- `[Based out of Memphis,Tn]
-- The "Our Story" paragraph in `about.html`
-- The third service card in `services.html`
+## Running locally
 
-## Contact form
+No build step is needed. Open `index.html` in a browser or serve this folder with any static server.
 
-The form in `contact.html` currently points to a placeholder Formspree URL
-(`https://docs.google.com/forms/d/1UyHK94miRTGozLYyNYrCQ8KdJ0zpio3dlXR4cn2Nuec/edit). It will not send you anything until
-you create a free account at https://formspree.io, create a form, and swap
-in your real form ID. This is covered in the deployment walkthrough.
+## Before publishing
 
-## Running it locally
-
-No build step needed — these are plain HTML/CSS/JS files. Open `index.html`
-directly in a browser, or serve the folder with any static server.
-
-## Deploying
-
-See the step-by-step Vercel deployment walkthrough provided alongside this
-file.
+Review business details and all public claims for accuracy. The contact details currently shown are `315-953-6939` and `Business@blackstallions.us`. Do not add operating authority numbers, performance statistics, or other claims unless they have been verified.
